@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compile — Growth Engineering Studio</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo">compile<span class="cursor">_</span></a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#work">Results</a>
+      <a href="#testimonials">Clients</a>
+    </nav>
+    <a href="#contact" class="btn btn-primary nav-cta">Start a project</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">IT &amp; Growth Marketing Studio</p>
+        <h1>We build marketing<br>like software.</h1>
+        <p class="hero-sub">Tested, shipped, and measured — Compile pairs engineering discipline with growth marketing so every campaign ships like a release, not a guess.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Start a project</a>
+          <a href="#process" class="btn btn-ghost">See how we work</a>
+        </div>
+      </div>
+
+      <div class="hero-panel" role="img" aria-label="Terminal showing a live campaign deployment log">
+        <div class="panel-bar">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-amber"></span>
+          <span class="dot dot-green"></span>
+          <span class="panel-title">deploy_log.sh</span>
+        </div>
+        <div class="panel-body">
+          <p class="line"><span class="prompt">$</span> compile deploy campaign_q3.yaml</p>
+          <p class="line out"><span class="ok">✓</span> audience synced <span class="fade">····</span> 1.2M reached</p>
+          <p class="line out"><span class="ok">✓</span> creative live <span class="fade">·····</span> 14 variants</p>
+          <p class="line out"><span class="ok">✓</span> pipeline optimizing <span class="fade">·</span> ROAS 4.8x</p>
+          <p class="line blink"><span class="prompt">_</span></p>
+
+          <div class="ticker">
+            <div class="ticker-item">
+              <span class="ticker-num" data-target="482" data-suffix="K">0</span>
+              <span class="ticker-label">Leads captured</span>
+            </div>
+            <div class="ticker-item">
+              <span class="ticker-num" data-target="4.8" data-decimal="1" data-suffix="x">0</span>
+              <span class="ticker-label">Avg. ROAS</span>
+            </div>
+            <div class="ticker-item">
+              <span class="ticker-num" data-target="126" data-suffix="">0</span>
+              <span class="ticker-label">Campaigns shipped</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <section class="trust">
+    <p class="trust-label">Running growth stacks for</p>
+    <div class="trust-logos">
+      <span>NORTHVALE</span>
+      <span>PIXELFORGE</span>
+      <span>ARC &amp; CO</span>
+      <span>HALIFAX RETAIL</span>
+      <span>LUMENWARE</span>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="section-head">
+      <p class="eyebrow">Services</p>
+      <h2>One team, two disciplines.</h2>
+    </div>
+    <div class="service-grid">
+      <div class="service-card">
+        <span class="tag">&lt;build/&gt;</span>
+        <h3>Web &amp; Product</h3>
+        <p>Sites, landing pages, and internal tools built for speed, tracking, and conversion — not just looks.</p>
+      </div>
+      <div class="service-card">
+        <span class="tag">&lt;acquire/&gt;</span>
+        <h3>Paid &amp; Performance</h3>
+        <p>Search, social, and programmatic campaigns run like experiments, with a clear read on what's working.</p>
+      </div>
+      <div class="service-card">
+        <span class="tag">&lt;automate/&gt;</span>
+        <h3>Marketing Ops</h3>
+        <p>CRM, email, and lifecycle automation wired together so leads never sit in a queue.</p>
+      </div>
+      <div class="service-card">
+        <span class="tag">&lt;measure/&gt;</span>
+        <h3>Analytics &amp; Reporting</h3>
+        <p>Dashboards that show revenue impact, not vanity metrics — built once, trusted every week.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS / PIPELINE -->
+  <section class="process" id="process">
+    <div class="section-head">
+      <p class="eyebrow">Process</p>
+      <h2>Every campaign runs the same pipeline.</h2>
+    </div>
+    <div class="pipeline">
+      <div class="stage">
+        <span class="stage-index">01</span>
+        <h3>Discover</h3>
+        <p>Audit your funnel, audience, and past data to find where growth is actually blocked.</p>
+      </div>
+      <div class="stage">
+        <span class="stage-index">02</span>
+        <h3>Build</h3>
+        <p>Design and develop the assets — pages, creative, campaigns — needed to test the plan.</p>
+      </div>
+      <div class="stage">
+        <span class="stage-index">03</span>
+        <h3>Launch</h3>
+        <p>Ship to a real audience with tracking in place from day one, not bolted on after.</p>
+      </div>
+      <div class="stage">
+        <span class="stage-index">04</span>
+        <h3>Optimize</h3>
+        <p>Weekly review of what's working. Cut what isn't, scale what is, repeat the cycle.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS BAND -->
+  <section class="results" id="work">
+    <div class="results-grid">
+      <div class="result">
+        <span class="result-num">3.4x</span>
+        <span class="result-label">Average pipeline growth in 6 months</span>
+      </div>
+      <div class="result">
+        <span class="result-num">62%</span>
+        <span class="result-label">Reduction in cost per lead</span>
+      </div>
+      <div class="result">
+        <span class="result-num">18</span>
+        <span class="result-label">Days average time to first launch</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS / CHANGELOG -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-head">
+      <p class="eyebrow">Changelog</p>
+      <h2>What clients say, on the record.</h2>
+    </div>
+    <div class="changelog">
+      <div class="entry">
+        <span class="entry-time">2026.04.12</span>
+        <p>"Compile rebuilt our lead funnel in three weeks. We finally have a dashboard the whole team actually opens."</p>
+        <span class="entry-author">— Dana Okafor, Head of Growth, Northvale</span>
+      </div>
+      <div class="entry">
+        <span class="entry-time">2026.02.03</span>
+        <p>"They treat marketing like an engineering problem. Every change is tested before it touches real spend."</p>
+        <span class="entry-author">— Marcus Webb, Founder, Pixelforge</span>
+      </div>
+      <div class="entry">
+        <span class="entry-time">2025.11.20</span>
+        <p>"Our cost per lead dropped by half in the first quarter. The weekly reporting alone was worth the switch."</p>
+        <span class="entry-author">— Priya Sharma, CMO, Arc &amp; Co</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band" id="contact">
+    <h2>Ready to ship growth<br>instead of guessing at it?</h2>
+    <p>Tell us where the funnel is stuck. We'll reply with a plan, not a sales deck.</p>
+    <a href="mailto:hello@compile.agency" class="btn btn-primary btn-lg">hello@compile.agency</a>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <span class="logo">compile<span class="cursor">_</span></span>
+    <p class="footer-prompt"><span class="prompt">$</span> echo "built with intent, shipped on schedule"</p>
+    <div class="footer-links">
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
